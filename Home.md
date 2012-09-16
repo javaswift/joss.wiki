@@ -1,1 +1,1 @@
-Welcome to the joss wiki!
+Check out the [future features](https://github.com/java-openstack/joss/wiki/Future-features) for JOSS.
