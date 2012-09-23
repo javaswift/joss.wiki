@@ -1,8 +1,8 @@
 Releases
 ========
 
-Currently working on v0.4.0
----------------------------
+Currently working on v0.4.0-SNAPSHOT
+------------------------------------
 Theme: *More functionality of Object Store in the client*
 * **download partial content**; added Range that allow downloads of partials, see http://docs.openstack.org/api/openstack-object-storage/1.0/content/retrieve-object.html
 * **supply your own etag**; added possibility to upload your own Etag, in case you use an inputstream but still require a server-side check on correct upload
