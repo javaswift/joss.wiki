@@ -3,6 +3,7 @@ Releases
 
 Currently working on v0.5.0-SNAPSHOT
 ------------------------------------
+Theme: *Working down the list of unsupported Object Storage features: https://github.com/java-openstack/joss/wiki/Future-features*
 
 v0.4.0
 ------
