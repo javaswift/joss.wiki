@@ -1,12 +1,16 @@
 Releases
 ========
 
-Currently working on v0.4.0-SNAPSHOT
+Currently working on v0.5.0-SNAPSHOT
 ------------------------------------
+
+v0.4.0
+------
 Theme: *More functionality of Object Store in the client*
 * **download partial content**; added Range that allow downloads of partials, see http://docs.openstack.org/api/openstack-object-storage/1.0/content/retrieve-object.html
 * **supply your own etag**; added possibility to upload your own Etag, in case you use an inputstream but still require a server-side comparison of MD5 hashes
 * **facilitate content sniffing**; added option to change Content-Type of an object. Useful when you do not wish to rely on the default Object Store file extension matcher to determine Content-Type, eg when you have your own content-sniffing algorithm
+* **better test coverage**; 98%+ JUnit test coverage achieved
 
 v0.3.0
 ------
