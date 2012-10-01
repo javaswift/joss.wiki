@@ -4,7 +4,8 @@ Releases
 Currently working on v0.5.0-SNAPSHOT
 ------------------------------------
 Theme: *Working down the list of unsupported Object Storage features: https://github.com/java-openstack/joss/wiki/Future-features*
-* **If-* headers** [_UNDER CONSTRUCTION_]; http://docs.openstack.org/api/openstack-object-storage/1.0/content/retrieve-object.html
+* **If-*-Since headers** [_UNDER CONSTRUCTION_]; http://docs.openstack.org/api/openstack-object-storage/1.0/content/retrieve-object.html
+* **If-Match / If-None-Match**; these headers instruct the ObjectStore to check against the passed value. In the case of If-None-Match, the content will only be returned if the value does not match (ie, content is modified). In the case of If-Match, the content will only be returned if the value matches (ie, content is unmodified). 
 * Minor changes/refactorings:
     * Removed all IOExceptions from StoredObject interface
     * Ability to add Content-Type as part of the upload, not only afterwards
