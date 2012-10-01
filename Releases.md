@@ -4,6 +4,11 @@ Releases
 Currently working on v0.5.0-SNAPSHOT
 ------------------------------------
 Theme: *Working down the list of unsupported Object Storage features: https://github.com/java-openstack/joss/wiki/Future-features*
+* If-* headers; http://docs.openstack.org/api/openstack-object-storage/1.0/content/retrieve-object.html
+* Minor changes/refactorings:
+** Removed all IOExceptions from StoredObject interface
+** Ability to add Content-Type as part of the upload, not only afterwards
+** Removed dependency on commons.lang
 
 v0.4.0
 ------
