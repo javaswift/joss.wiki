@@ -3,7 +3,6 @@ Future features
 
 Object Storage Swift API related functionality
 ----------------------------------------------
-* various If-*-Since parameters -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/retrieve-object.html
 * object expire/delete -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/Expiring_Objects-e1e3228.html
 * segmenting large uploads -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/large-object-creation.html
 * chunking -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/chunked-transfer-encoding.html
