@@ -4,7 +4,7 @@ Release notes
 Currently working on v0.5.0-SNAPSHOT
 ------------------------------------
 Theme: *Working down the list of unsupported Object Storage features: https://github.com/java-openstack/joss/wiki/Future-features*
-* **X-Delete-After / X-Delete-At**; _in progress_ (object expire/delete -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/Expiring_Objects-e1e3228.html)
+* **X-Delete-After / X-Delete-At**; with X-Delete-At, the ObjectStore can be instructed to remove an object at the specified date/time. With X-Delete-After, the ObjectStore is instructed to remove the object x seconds after the current date/time. 
 * **If-*Modified-Since headers**; these headers instruct the ObjectStore to check against the last modification date. In the case of If-Modified-Since, the content will be returned if changes have taken place. In the case of If-Unmodified-Since, the content will be returned if changes have NOT taken place. See also, the Openstack API: http://docs.openstack.org/api/openstack-object-storage/1.0/content/retrieve-object.html
 * **If-Match / If-None-Match**; these headers instruct the ObjectStore to check against the passed value. In the case of If-None-Match, the content will only be returned if the value does not match (ie, content is modified). In the case of If-Match, the content will only be returned if the value matches (ie, content is unmodified). 
 * **Exception hierarchy**; CommandException subclasses to prevent the need to compare exception content on catching. Every fail condition resulting from a HTTP status now translates to a corresponding exception.
