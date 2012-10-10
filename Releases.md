@@ -1,8 +1,11 @@
 Release notes
 =============
 
-Currently working on v0.5.0-SNAPSHOT
+Currently working on v0.6.0-SNAPSHOT
 ------------------------------------
+
+v0.5.0
+------
 Theme: *Working down the list of unsupported Object Storage features: https://github.com/java-openstack/joss/wiki/Future-features*
 * **X-Delete-After / X-Delete-At**; with X-Delete-At, the ObjectStore can be instructed to remove an object at the specified date/time. With X-Delete-After, the ObjectStore is instructed to remove the object x seconds after the current date/time. 
 * **If-*Modified-Since headers**; these headers instruct the ObjectStore to check against the last modification date. In the case of If-Modified-Since, the content will be returned if changes have taken place. In the case of If-Unmodified-Since, the content will be returned if changes have NOT taken place. See also, the Openstack API: http://docs.openstack.org/api/openstack-object-storage/1.0/content/retrieve-object.html
