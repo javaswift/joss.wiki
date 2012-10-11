@@ -3,6 +3,7 @@ Release notes
 
 Currently working on v0.6.0-SNAPSHOT
 ------------------------------------
+* **OnFileObjectLoader**; you can set up a folder with a layer of subfolders (ie, containers) and files (ie, objects). The ClientMock can be instructed to load this entire folder structure and convert it into an in-memory ObjectStore. 
 
 v0.5.0
 ------
