@@ -3,6 +3,8 @@ Release notes
 
 Currently working on v0.6.0-SNAPSHOT
 ------------------------------------
+* **Large Object Creation**; ... _under construction_ ... 
+http://docs.openstack.org/api/openstack-object-storage/1.0/content/large-object-creation.html
 * **OnFileObjectLoader**; you can set up a folder with a layer of subfolders (ie, containers) and files (ie, objects). The ClientMock can be instructed to load this entire folder structure and convert it into an in-memory ObjectStore. 
 
 v0.5.0
