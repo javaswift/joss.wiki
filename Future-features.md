@@ -21,3 +21,4 @@ Wishlist for JOSS separate from Object Storage functionality
 * Persistable in-memory Object Store; useful if a server is running on in-memory object store and wants to persist its state after a server restart
 * Thread safety; a number of routines have to be made thread-safe so that the usage of a connection pool of accounts is not necessary, but a single client can be instantiated in a Spring context
 * Public URLs for Mock ObjectStore
+* 100% coverage
