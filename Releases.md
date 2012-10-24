@@ -7,6 +7,8 @@ Currently working on v0.6.0-SNAPSHOT
 http://docs.openstack.org/api/openstack-object-storage/1.0/content/large-object-creation.html
 * **Factories**; factories that can be used in Spring to get a self-reauthenticating account singleton 
 * **OnFileObjectLoader**; you can set up a folder with a layer of subfolders (ie, containers) and files (ie, objects). The ClientMock can be instructed to load this entire folder structure and convert it into an in-memory ObjectStore. 
+* **Thread safety**; a number of routines have been made thread-safe so that the usage of a connection pool of accounts is not necessary, but a single Account can be instantiated in a Spring context
+* **100% test coverage**; all JOSS code is now covered by tests
 
 v0.5.0
 ------
