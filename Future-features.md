@@ -20,3 +20,4 @@ Wishlist for JOSS separate from Object Storage functionality
 * Content-sniffing; make content-sniffing (as opposed to file extension matching) a part of JOSS
 * Persistable in-memory Object Store; useful if a server is running on in-memory object store and wants to persist its state after a server restart
 * Public URLs for Mock ObjectStore
+* Method for asking whether an object's metadata has been read
