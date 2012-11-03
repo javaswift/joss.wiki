@@ -4,7 +4,7 @@ Release notes
 Currently working on v0.6.0-SNAPSHOT
 ------------------------------------
 Theme: *First usage in the 42 project and feedback from the team*
-* **Large Object Creation**; ... _under construction_ ... Segmented files and manifests can be uploaded. Still need to read segments from File and implement mock versions of segmented files
+* **Large Object Creation**; Segmented files and manifests can be uploaded. Files and byte array are automatically segmented if the segmentation size is exceeded.
 http://docs.openstack.org/api/openstack-object-storage/1.0/content/large-object-creation.html
 * **Factories**; factories that can be used in Spring to get a self-reauthenticating account singleton 
 * **OnFileObjectLoader**; you can set up a folder with a layer of subfolders (ie, containers) and files (ie, objects). The ClientMock can be instructed to load this entire folder structure and convert it into an in-memory ObjectStore. 
