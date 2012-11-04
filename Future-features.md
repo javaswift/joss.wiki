@@ -13,6 +13,7 @@ Object Storage Swift API related functionality
 * Serialized output for containers -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/serialized-output.html
 * Fine-grained authorization on containers -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/special-metadata-acls.html
 * Pseudo-hierarchies (to emulate directory structures) -> specifically, example 4.36/4.37 (path and delimiter) in http://docs.openstack.org/api/openstack-object-storage/1.0/content/folders-directories.html
+* Automatically apply Swift convention for large objects, which is to store segmented objects separate from the manifests into a "_segments"-postfixed container: http://docs.openstack.org/developer/swift/overview_large_objects.html
 
 Wishlist for JOSS separate from Object Storage functionality
 ------------------------------------------------------------
