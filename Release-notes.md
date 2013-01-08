@@ -4,7 +4,8 @@ Release notes
 Currently working on v0.7.0-SNAPSHOT
 ------------------------------------
 Theme: *plug'n'play for the convenience user and power for the power user*
-* **Paging lists of containers** -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/paging-containers.html
+* **Paging lists of containers** -> **TBD** http://docs.openstack.org/api/openstack-object-storage/1.0/content/paging-containers.html
+* **Paging lists of objects** -> **TBD** http://docs.openstack.org/api/openstack-object-storage/1.0/content/paging-objects.html
 * ...
 
 v0.6.1
