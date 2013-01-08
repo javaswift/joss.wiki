@@ -10,6 +10,7 @@ http://docs.openstack.org/api/openstack-object-storage/1.0/content/large-object-
 * **OnFileObjectLoader**; you can set up a folder with a layer of subfolders (ie, containers) and files (ie, objects). The ClientMock can be instructed to load this entire folder structure and convert it into an in-memory ObjectStore. 
 * **Thread safety**; a number of routines have been made thread-safe so that the usage of a connection pool of accounts is not necessary, but a single Account can be instantiated in a Spring context
 * **Other HTTP client**; the default HTTP client now has a different connection manager (PoolingClientConnectionManager) than the default single-threaded one (BasicClientConnectionManager). You can still bring your own if this one is not good enough.
+* **Caching on/off**; JOSS lazy-reads the metadata on an instance and then never again. It is possible to turn off this caching mechanism, so that metadata is always loaded for every get call on account/container/object instance.
 * Minor changes/refactorings:
     * **100% Test coverage**; all JOSS code is now covered by tests
     * **Cyclic dependencies**; eliminated all relevant cyclic dependencies from the code base
