@@ -4,15 +4,17 @@ Release notes
 Currently working on v0.6.0-SNAPSHOT
 ------------------------------------
 Theme: *First usage in the 42 project and feedback from the team*
-* **Package refactoring**; core Swift classes moved to model, original model classes moved to instructions and information
 * **Large Object Creation**; Segmented files and manifests can be uploaded. Files and byte array are automatically segmented if the segmentation size is exceeded.
 http://docs.openstack.org/api/openstack-object-storage/1.0/content/large-object-creation.html
 * **Factories**; factories that can be used in Spring to get a self-reauthenticating account singleton 
 * **OnFileObjectLoader**; you can set up a folder with a layer of subfolders (ie, containers) and files (ie, objects). The ClientMock can be instructed to load this entire folder structure and convert it into an in-memory ObjectStore. 
 * **Thread safety**; a number of routines have been made thread-safe so that the usage of a connection pool of accounts is not necessary, but a single Account can be instantiated in a Spring context
 * **Other HTTP client**; the default HTTP client now has a different connection manager (PoolingClientConnectionManager) than the default single-threaded one (BasicClientConnectionManager). You can still bring your own if this one is not good enough.
-* **100% test coverage**; all JOSS code is now covered by tests
-* **cyclic dependencies**; eliminated all relevant cyclic dependencies from the code base
+* Minor changes/refactorings:
+    * **100% Test coverage**; all JOSS code is now covered by tests
+    * **Cyclic dependencies**; eliminated all relevant cyclic dependencies from the code base
+    * **Public URL exposed by Account**; Account now returns the public URL configured in the Object Store for the Account
+    * **Package refactoring**; core Swift classes moved to model, original model classes moved to instructions and information
 
 v0.5.0
 ------
