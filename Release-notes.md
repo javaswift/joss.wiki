@@ -1,8 +1,12 @@
 Release notes
 =============
 
-Currently working on v0.6.0-SNAPSHOT
+Currently working on v0.7.0-SNAPSHOT
 ------------------------------------
+* ... tbd...
+
+v0.6.1
+------
 Theme: *First usage in the 42 project and feedback from the team*
 * **Large Object Creation**; Segmented files and manifests can be uploaded. Files and byte array are automatically segmented if the segmentation size is exceeded.
 http://docs.openstack.org/api/openstack-object-storage/1.0/content/large-object-creation.html
