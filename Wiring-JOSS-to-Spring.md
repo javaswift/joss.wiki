@@ -17,6 +17,20 @@ In your application context (ie, probably application-context.xml), you need the
     <bean id="cloudAccount" factory-bean="cloudFactory" factory-method="createAccount"/>
 ```
 
+The **AccountConfig** contains all the information needed to authenticate against the ObjectStore. JOSS will use username, password and tenant to authenticate against the authentication URL. On success, it will gain access to the authentication token and the URLs to send requests to.
+
+**AccountFactory** is the bean that will create the Account instance. Its method `createAccount` will be called to actually do that.
+
+Using JNDI
+----------
+Of course, it's also possible to wire your config bean using JNDI:
+
+```xml
+<jee:jndi-lookup id="cloudConfig" jndi-name="some-path/cloud-config" expected-type="nl.tweeenveertig.openstack.client.factory.AccountConfig" />
+```
+
+This is especially sensible if you have multiple environments where you deploy your application.
+
 Calling account
 ---------------
 In your code, you just make sure you have access to the "cloudAccount" bean. You could use @Autowired, for example.
