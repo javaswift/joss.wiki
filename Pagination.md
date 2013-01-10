@@ -1,11 +1,33 @@
 The naive approach
 ------------------
+Let us presume you have a list of 5 elements, like this:
+
+```text
+    alpha
+    beta
+    gamma
+    delta
+    epsilon
+```
+
+The most basic form of pagination is the way the OpenStack API implemented it. You have to pass the point from where to continue and a page size.
+
+```java
+    Collection<Container> containers = account.list(null, "beta", 2);
+```
+
+In this case, the next element after "beta" will be the starting point and a maximum of 2 elements will be added to the page. So the result will be:
+
+```text
+    gamma
+    delta
+```
 
 Using a PaginationMap
 ---------------------
-OpenStack allows pagination, although in a strange way. You have to pass the *last record on the previous page* plus the page size. Normally, you would expect to be able to pass a page and a page size.
+Although the OpenStack API allows pagination, it is done in a strange way. You have to pass the *last record on the previous page* plus the page size. Normally, you would expect to be able to pass a page and a page size. If you have to have knowledge of the previous page, you can hardly do things like showing the last page, unless you pass all the pages before it first.
 
-JOSS has functionality with which you can simulate the latter form.
+JOSS has functionality with which you can simulate the page/page size way of pagination.
 
 Let's presume you have an account, then you can build up a map like so:
 
