@@ -49,7 +49,7 @@ If you want to go through all pages, it looks like this:
 ```
 This approach also works on StoredObject listings.
 
-Note that the map is static, so if the underlying containers are added or deleted, this will not be shown. You will have to generate a new map to reflect the changed situation.
+Note that the map is created once and NOT automatically refreshed, so if the underlying containers are added or deleted, this will not be shown. You will have to generate a new map to reflect the changed situation.
 
 Filtering
 ---------
