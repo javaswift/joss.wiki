@@ -29,7 +29,7 @@ Although the OpenStack API allows pagination, it is done in a strange way. You h
 
 JOSS has functionality with which you can simulate the page/page size way of pagination.
 
-Let's presume you have an account, then you can build up a map like so:
+Let's presume you have an account, then you can build up a map based on a page size of 10 like so:
 
 ```java
     PaginationMap paginationMap = account.getPaginationMap(10);
