@@ -53,3 +53,36 @@ Note that the map is static, so if the underlying containers are added or delete
 
 Filtering
 ---------
+You have a number of containers (or objects), but you only want to show the ones starting with a certain prefix. Let's suppose these are the container names you have:
+
+```text
+    alpha
+    prod-alpha
+    beta
+    prod-beta
+    gamma
+    prod-gamma
+    delta
+    prod-delta
+    epsilon
+    prod-epsilon
+``` 
+
+If you only want to page over the items starting with "prod-" this is what you do with the PaginationMap:
+
+```java
+    PaginationMap paginationMap = account.getPaginationMap("prod-", 10);
+```
+
+From there on, it works in the same way. So if you would be running the print loop shown in the section before this on, this would be your output:
+
+```text
+PAGE 0
+prod-alpha
+prod-beta
+PAGE 1
+prod-gamma
+prod-delta
+PAGE 2
+prod-epsilon
+``` 
