@@ -7,3 +7,4 @@ Also have a look at the [future features](https://github.com/java-openstack/joss
 Tutorials
 ---------
 * [Pagination](https://github.com/java-openstack/joss/wiki/Pagination); shows how you can use JOSS to implement pagination for listing containers and objects. This tutorial also describes how the filter functionality works
+* [Wiring to Spring](https://github.com/java-openstack/joss/wiki/Wiring-JOSS-to-Spring); shows how to wire JOSS to a Spring application context
