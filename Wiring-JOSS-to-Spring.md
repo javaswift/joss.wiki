@@ -1,6 +1,6 @@
 Quick start
 -----------
-In your application context (ie, probably application-context.xml), you need the following blocks:
+In your Spring application context (ie, probably application-context.xml), you need the following beans:
 
 ```xml
     <bean id="cloudConfig" class="nl.tweeenveertig.openstack.client.factory.AccountConfig">
@@ -63,7 +63,27 @@ If you do not want to use the standard HttpClient implementation that JOSS insta
     </bean>
 ```
 
-Caching
--------
+Reauthentication
+----------------
+It is possible to turn off the automatic reauthentication in case you want to be in control of that proces.
 
+```xml
+    <bean id="cloudFactory" class="nl.tweeenveertig.openstack.client.factory.AccountFactory">
+        <property name="config" ref="cloudConfig"/>
+        <property name="allowReauthenticate" value="false"/>
+    </bean>
+```
 
+Caching (v0.7.0+)
+-----------------
+Account, Container and StoredObject all lazy-load their metadata and stick to that metadata once it has been loaded. Though it is possible to force a refresh through the `reload` method, you can also disable caching entirely.
+
+```xml
+    <bean id="cloudFactory" class="nl.tweeenveertig.openstack.client.factory.AccountFactory">
+        <property name="config" ref="cloudConfig"/>
+        <property name="allowCaching" value="false"/>
+    </bean>
+```
+
+The consequence of this operation is that for every getter call on an entity, a HTTP HEAD call is made to the ObjectStore. It's your call.
+ 
