@@ -71,7 +71,7 @@ You have a number of containers (or objects), but you only want to show the ones
 If you only want to page over the items starting with "prod-" this is what you do with the PaginationMap:
 
 ```java
-    PaginationMap paginationMap = account.getPaginationMap("prod-", 10);
+    PaginationMap paginationMap = account.getPaginationMap("prod-", 2);
 ```
 
 From there on, it works in the same way. So if you would be running the print loop shown in the section before this on, this would be your output:
