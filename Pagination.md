@@ -66,7 +66,7 @@ You have a number of containers (or objects), but you only want to show the ones
     prod-delta
     epsilon
     prod-epsilon
-``` 
+```
 
 If you only want to page over the items starting with "prod-" this is what you do with the PaginationMap:
 
