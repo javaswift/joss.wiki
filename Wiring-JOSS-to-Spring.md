@@ -26,7 +26,8 @@ Using JNDI
 Of course, it's also possible to wire your config bean using JNDI:
 
 ```xml
-<jee:jndi-lookup id="cloudConfig" jndi-name="some-path/cloud-config" expected-type="nl.tweeenveertig.openstack.client.factory.AccountConfig" />
+<jee:jndi-lookup id="cloudConfig" jndi-name="some-path/cloud-config" 
+    expected-type="nl.tweeenveertig.openstack.client.factory.AccountConfig" />
 ```
 
 This is especially sensible if you have multiple environments where you deploy your application.
@@ -44,6 +45,7 @@ The account bean is meant for long-living web applications. The bean will make u
 
 Your own HTTP client
 --------------------
+If you do not want to use the standard HttpClient implementation that JOSS instantiates, you can roll your own.
 
 ```xml
     <bean id="httpClient" class="org.apache.http.impl.client.DefaultHttpClient">
