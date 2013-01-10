@@ -17,6 +17,17 @@ In your application context (ie, probably application-context.xml), you need the
     <bean id="cloudAccount" factory-bean="cloudFactory" factory-method="createAccount"/>
 ```
 
+Calling account
+---------------
+In your code, you just make sure you have access to the "cloudAccount" bean. You could use @Autowired, for example.
+
+```java
+   @Autowired
+   private Account account;
+```
+
+The account bean is meant for long-living web applications. The bean will make use of the same token for as long as possible. When the authentication token expires, it is capable of automatically re-authenticating itself.
+
 Your own HTTP client
 --------------------
 
@@ -40,5 +51,3 @@ Caching
 -------
 
 
-Calling account
----------------
