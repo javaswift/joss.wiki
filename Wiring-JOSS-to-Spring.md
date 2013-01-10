@@ -12,7 +12,6 @@ In your application context (ie, probably application-context.xml), you need the
 
     <bean id="cloudFactory" class="nl.tweeenveertig.openstack.client.factory.AccountFactory">
         <property name="config" ref="cloudConfig"/>
-        <property name="httpClient" ref="httpClient"/>
     </bean>
 
     <bean id="cloudAccount" factory-bean="cloudFactory" factory-method="createAccount"/>
@@ -33,6 +32,6 @@ Your own HTTP client
 
     <bean id="cloudFactory" class="nl.tweeenveertig.openstack.client.factory.AccountFactory">
         <property name="config" ref="cloudConfig"/>
-        **<property name="httpClient" ref="httpClient"/>**
+        <property name="httpClient" ref="httpClient"/>
     </bean>
 ```
