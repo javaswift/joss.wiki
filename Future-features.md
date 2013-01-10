@@ -8,8 +8,6 @@ Object Storage Swift API related functionality
 * Content encoding -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/enabling-file-compression-with-content-encoding-header.html
 * Content disposition (ie, bypassing content handling in the browser, and forcing file save) -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/enabling-browser-bypass-with-content-disposition-header.html
 * Versioning -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/Object_Versioning-e1e3230.html, better yet Folsom's object versioning -> http://docs.openstack.org/developer/swift/overview_object_versioning.html
-* Paging lists of containers -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/paging-containers.html
-* Paging lists of objects -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/paging-objects.html
 * Serialized output for containers -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/serialized-output.html
 * Fine-grained authorization on containers -> http://docs.openstack.org/api/openstack-object-storage/1.0/content/special-metadata-acls.html
 * Pseudo-hierarchies (to emulate directory structures) -> specifically, example 4.36/4.37 (path and delimiter) in http://docs.openstack.org/api/openstack-object-storage/1.0/content/folders-directories.html
