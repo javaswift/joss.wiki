@@ -6,6 +6,7 @@ Currently working on v0.7.0-SNAPSHOT
 Theme: *plug'n'play for the convenience user and power for the power user*
 * **Paging lists of containers and objects**; OpenStack paging can now be accessed either in the original form (using the last entry's name on the previous page as a marker), or with a page
 * **Listing only containers and objects with a prefix**; containers and objects can have their lists filtered on name prefixes
+* **Public URL for mock implementation**; **TBD**
 * ...
 
 v0.6.1
