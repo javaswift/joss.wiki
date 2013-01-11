@@ -9,6 +9,7 @@ In your Spring application context (ie, probably application-context.xml), you n
         <property name="password" value="password"/>
         <property name="authUrl" value="http://url.where.you.authenticate"/>
         <property name="mock" value="false"/>
+        <property name="mockPublicUrl" value="http://localhost:8080/images"/> <!-- v0.7.0+ -->
     </bean>
 
     <bean id="cloudFactory" class="nl.tweeenveertig.openstack.client.factory.AccountFactory">
@@ -18,7 +19,9 @@ In your Spring application context (ie, probably application-context.xml), you n
     <bean id="cloudAccount" factory-bean="cloudFactory" factory-method="createAccount"/>
 ```
 
-The **AccountConfig** contains all the information needed to authenticate against the ObjectStore. JOSS will use username, password and tenant to authenticate against the authentication URL. On success, it will gain access to the authentication token and the URLs to send requests to. The mock parameter determines whether the real implementation (ie, actual access to the ObjectStore) or the mock implementation (ie, in-memory simulated ObjectStore) will be used.
+The **AccountConfig** contains all the information needed to authenticate against the ObjectStore. JOSS will use username, password and tenant to authenticate against the authentication URL. On success, it will gain access to the authentication token and the URLs to send requests to. 
+
+The **mock** parameter determines whether the real implementation (ie, actual access to the ObjectStore) or the mock implementation (ie, in-memory simulated ObjectStore) will be used. If you mock JOSS, you can also pass your own public URL. This URL will be used as the prefix to your content. One usage for this could be that you set up your own controller to access content in mock mode.
 
 **AccountFactory** is the bean that will create the Account instance. Its method `createAccount` will be called to actually do that.
 
