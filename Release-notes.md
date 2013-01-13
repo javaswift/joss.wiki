@@ -7,7 +7,7 @@ Theme: *plug'n'play for the convenience user and power for the power user*
 * **Paging lists of containers and objects**; OpenStack paging can now be accessed either in the original form (using the last entry's name on the previous page as a marker), or with a page. Note that the list methods have change from `listX` to just `list`
 * **Listing only containers and objects with a prefix**; containers and objects can have their lists filtered on name prefixes
 * **Public URL for mock implementation**; a placeholder URL can be passed to the mock implementation. This URL will be prefixed to the container/object. In this way you can set up your own controllers that access content and still have it work in mock mode
-* **Serialized output for containers** -> **TBD** http://docs.openstack.org/api/openstack-object-storage/1.0/content/serialized-output.html
+* **Serialized output for containers** -> When containers and stored objects are listed, use is made of the JSON objects instead of the plain text lines
 * ...
 
 v0.6.1
