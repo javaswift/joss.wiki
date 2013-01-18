@@ -9,9 +9,9 @@ Theme: *plug'n'play for the convenience user and power for the power user*
 * **Public URL for mock implementation**; a placeholder URL can be passed to the mock implementation. This URL will be prefixed to the container/object. In this way you can set up your own controllers that access content and still have it work in mock mode
 * **Serialized output for containers**; when containers and stored objects are listed, use is made of the JSON objects instead of the plain text lines
 * **Reuse the header information from container/object listing for metadata**; specific header fields passed by the Account/Container `list` operation are now stored and do not automatically lead to a refetch when queried (unless caching is turned off)
-* **Logging critical information**; **TBD**
 * Minor changes/refactorings:
     * **Check your calls to the ObjectStore**; Account can let you know how many HTTP calls to the ObjectStore have been made so far
+    * **Logging critical information**; various logging statements added (INFO, WARN and ERROR level), for configuration, critical components and exceptions
 
 v0.6.1
 ------
