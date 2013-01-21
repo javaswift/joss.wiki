@@ -6,4 +6,6 @@ This page is aimed at helping you understand how JOSS decides when calls are mad
 * **List calls**; on fetching lists of containers and objects, exactly one call is placed to the server. Note that for the following fields no extra calls are made:
     * **Container**; count and bytes used
     * **StoredObject**; etag, content length, content type and last modified
+
     All other fields require the fetching of the metadata, which equals one calls per instance.
+* **...**; ...
