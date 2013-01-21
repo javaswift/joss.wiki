@@ -1,6 +1,6 @@
 The naive approach
 ------------------
-Let us presume you have a list of 5 elements, like this:
+Let us presume you have a list of 5 containers, like this:
 
 ```text
     alpha
