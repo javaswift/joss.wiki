@@ -8,5 +8,6 @@ This page is aimed at helping you understand how JOSS decides when calls are mad
     * **StoredObject**; etag, content length, content type and last modified
 
     All other fields require the fetching of the metadata, which equals _one call_ per instance.
-* **Metadata**; all data on a field is only retrieved once, unless caching is turned off. You can also force an instance to 'reload' its metadata.
-* **...**; ...
+* **Metadata**; all data on a field is only retrieved once, unless caching is turned off. You can also force an instance to `reload` its metadata.
+* **Upload**; any upload call immediately starts the upload proces with exactly _one call_.
+* **`exists`**; makes exactly _one call_ to the server to see if the instance exists. The result is cached.
