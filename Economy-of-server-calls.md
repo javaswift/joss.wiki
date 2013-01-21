@@ -9,5 +9,9 @@ This page is aimed at helping you understand how JOSS decides when calls are mad
 
     All other fields require the fetching of the metadata, which equals _one call_ per instance.
 * **Metadata**; all data on a field is only retrieved once, unless caching is turned off. You can also force an instance to `reload` its metadata.
-* **Upload**; any upload call immediately starts the upload proces with exactly _one call_.
+* **Upload**; any upload call immediately starts the upload process with exactly _one call_.
+* **Download**; all download calls immediately start the download process with exactly _one call_.
 * **`exists`**; makes exactly _one call_ to the server to see if the instance exists. The result is cached.
+* **Move**; ie, copy/delete, therefore _two calls_, relatively expensive.
+
+Account can be asked (with `getNumberOfCalls`) how many calls it placed to the server. 
