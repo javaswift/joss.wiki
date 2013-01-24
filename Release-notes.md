@@ -3,7 +3,8 @@ Release notes
 
 Currently working on v0.8.0-SNAPSHOT
 ------------------------------------
-* ...
+Theme: *polishing for v1.0*
+* **Refactoring AccountConfig**; TBD
 
 v0.7.0
 ------
